@@ -1,0 +1,15 @@
+n = int(input("Enter a number:"))
+o = int(input("Enter second number:"))
+sum = n+o
+print("Sum=",sum)
+sub = n-o
+print("Sub=",sub)
+multiply = n*o
+print("multyply=",multiply)
+if(o== 0):
+   print("Cant devide")
+else:
+   divide = n/o
+   print("Divide=",divide)
+
+
