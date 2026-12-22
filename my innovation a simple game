@@ -1,0 +1,17 @@
+n = input("Enter a Emoji:")
+if(n=="🤣😂"):
+   print("Laughing Emoji")
+elif(n=="😘"):
+   print("Kiss emoji")
+elif(n== "😍"):
+   print("so sweet")
+elif(n== "😒"):
+   print("Moody")
+elif(n=="🥰"):
+  print("Happy")
+elif(n=="😎"):
+   print("Cool")
+elif(n=="😤"):
+   print("Angry")
+else:
+   print("cant recognize")
